@@ -43,27 +43,36 @@ export default function Contact() {
             <div className="mb-8">
               <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Locations</h3>
               
-              <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex gap-4">
-                <span className="text-3xl">📍</span>
-                <div>
-                  <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
-                  <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
-                  <p className="text-gray-700">Indore, MP, India - 452001</p>
+              <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl">
+                <div className="flex flex-col gap-6">
+                  <div className="flex gap-4">
+                    <span className="text-3xl" aria-hidden="true">
+                      📍
+                    </span>
+                    <div>
+                      <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
+                      <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
+                      <p className="text-gray-700">Indore, MP, India - 452001</p>
+                    </div>
+                  </div>
+
+                  <div className="h-px bg-blue-200/60" />
+
+                  <div className="flex gap-4">
+                    <span className="text-3xl" aria-hidden="true">
+                      📍
+                    </span>
+                    <div>
+                      <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
+                      <p className="text-gray-700">San Francisco Bay Area</p>
+                      <p className="text-gray-700">California, US</p>
+                    </div>
+                  </div>
                 </div>
-                
-                <br>
-                  
-                <span className="text-3xl">📍</span>
-                <div>
-                  <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
-                  <p className="text-gray-700">San Francisco Bay Area</p>
-                  <p className="text-gray-700">California, US</p>
-                </div>
-                
               </div>
             </div>
 
-            <div className="mt-auto">
+            {/* <div className="mt-auto">
               <h3 className="text-2xl font-bold text-gray-900 mb-6">Location</h3>
               <div className="rounded-xl overflow-hidden shadow-lg">
                 <iframe 
@@ -76,7 +85,7 @@ export default function Contact() {
                   referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
-            </div>
+            </div> */}
           </div>
 
           {/* Right Column - Contact Form */}
