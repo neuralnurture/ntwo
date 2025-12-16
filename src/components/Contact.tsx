@@ -41,7 +41,7 @@ export default function Contact() {
           {/* Left Column - Office Address & Map */}
           <div className="flex flex-col">
             <div className="mb-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Office Address</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Locations</h3>
               
               <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex gap-4">
                 <span className="text-3xl">📍</span>
@@ -50,6 +50,16 @@ export default function Contact() {
                   <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
                   <p className="text-gray-700">Indore, MP, India - 452001</p>
                 </div>
+                
+                <br>
+                  
+                <span className="text-3xl">📍</span>
+                <div>
+                  <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
+                  <p className="text-gray-700">San Francisco Bay Area</p>
+                  <p className="text-gray-700">California, US</p>
+                </div>
+                
               </div>
             </div>
 
