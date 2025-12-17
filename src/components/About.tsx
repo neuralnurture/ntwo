@@ -8,7 +8,7 @@ export default function About() {
     {
       icon: '🏢',
       title: 'Fortune 500 Experience',
-      description: "We've built and deployed ML systems at Amazon, Rakuten, and Toyota, serving millions of users globally."
+      description: "We've built and deployed ML systems at Amazon, Rakuten, and Woven by Toyota, serving millions of users globally."
     },
     {
       icon: '🚀',
@@ -25,7 +25,7 @@ export default function About() {
         
         <div className="max-w-4xl mx-auto">
           <p className="text-lg text-gray-600 text-center mb-12 leading-relaxed">
-          Neural Nurture is in stealth mode, building AI solutions that bridge academic research and industry needs. Founded in 2025 by Tokyo Institute of Technology alumni with extensive experience at Amazon, Rakuten, and Toyota, we combine academic rigor with practical industry insight. Our founders bring world-class education from premier institutes, over 18 years of combined experience and 10+ publications in prestigious international conferences including CVPR, WACV, ISNN, and ICSC, we are uniquely positioned to tackle complex AI challenges.
+          Neural Nurture is in stealth mode, building AI solutions that bridge academic research and industry needs. Founded in 2025 by Tokyo Institute of Technology alumni with extensive experience at Amazon, Rakuten, and Woven by Toyota, we combine academic rigor with practical industry insight. Our founders bring world-class education from premier institutes, over 15 years of combined experience and 10+ publications in prestigious international conferences including CVPR, WACV, ISNN, and ICSC, we are uniquely positioned to tackle complex AI challenges.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6 mt-12">

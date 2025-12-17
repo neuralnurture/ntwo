@@ -52,7 +52,7 @@ export default function Contact() {
                     <div>
                       <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
                       <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
-                      <p className="text-gray-700">Indore, MP, India - 452001</p>
+                      <p className="text-gray-700">Indore, MP, India</p>
                     </div>
                   </div>
 
