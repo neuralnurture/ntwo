@@ -66,6 +66,7 @@ export default function Contact() {
                       <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
                       <p className="text-gray-700">San Francisco Bay Area</p>
                       <p className="text-gray-700">California, US</p>
+                      <p className="text-gray-700">Phone: ‪+1 (628) 400-6896</p>
                     </div>
                   </div>
                 </div>
