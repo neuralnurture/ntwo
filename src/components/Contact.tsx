@@ -42,49 +42,47 @@ export default function Contact() {
           <div className="flex flex-col">
             <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Locations</h3>
 
-            <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex-1">
-              <div className="flex flex-col gap-6">
-                <div className="flex gap-4">
-                  <span className="text-3xl" aria-hidden="true">
-                    📍
-                  </span>
-                  <div>
-                    <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
-                    <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
-                    <p className="text-gray-700">Indore, MP, India</p>
-                  </div>
+            <div className="space-y-4 mb-8">
+              <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex gap-4">
+                <span className="text-3xl" aria-hidden="true">
+                  📍
+                </span>
+                <div>
+                  <p className="text-xs font-bold text-blue-600 uppercase tracking-wide mb-1">India</p>
+                  <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
+                  <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
+                  <p className="text-gray-700">Indore, MP, India - 452001</p>
                 </div>
+              </div>
 
-                <div className="h-px bg-blue-200/60" />
-
-                <div className="flex gap-4">
-                  <span className="text-3xl" aria-hidden="true">
-                    📍
-                  </span>
-                  <div>
-                    <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
-                    <p className="text-gray-700">San Francisco Bay Area</p>
-                    <p className="text-gray-700">California, US</p>
-                    <p className="text-gray-700">Phone: ‪+1 (628) 400-6896</p>
-                  </div>
+              <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex gap-4">
+                <span className="text-3xl" aria-hidden="true">
+                  📍
+                </span>
+                <div>
+                  <p className="text-xs font-bold text-blue-600 uppercase tracking-wide mb-1">United States</p>
+                  <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
+                  <p className="text-gray-700">San Francisco Bay Area</p>
+                  <p className="text-gray-700">California, US</p>
+                  <p className="text-gray-700">Phone: ‪+1 (628) 400-6896</p>
                 </div>
               </div>
             </div>
 
-            {/* <div className="mt-auto">
+            <div className="mt-auto">
               <h3 className="text-2xl font-bold text-gray-900 mb-6">Location</h3>
               <div className="rounded-xl overflow-hidden shadow-lg">
-                <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.142225231275!2d75.88431927625562!3d22.722954479384928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd739ee4b3a1%3A0xf6349d27b46dc183!2sNeural%20Nurture%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1748408016439!5m2!1sen!2sin" 
-                  width="100%" 
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.142225231275!2d75.88431927625562!3d22.722954479384928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd739ee4b3a1%3A0xf6349d27b46dc183!2sNeural%20Nurture%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1748408016439!5m2!1sen!2sin"
+                  width="100%"
                   height="300"
                   style={{ border: 0 }}
-                  allowFullScreen 
-                  loading="lazy" 
+                  allowFullScreen
+                  loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
               </div>
-            </div> */}
+            </div>
           </div>
 
           {/* Right Column - Contact Form */}
