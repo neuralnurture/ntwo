@@ -40,34 +40,32 @@ export default function Contact() {
         <div className="grid md:grid-cols-2 gap-12">
           {/* Left Column - Office Address & Map */}
           <div className="flex flex-col">
-            <div className="mb-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Locations</h3>
-              
-              <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl">
-                <div className="flex flex-col gap-6">
-                  <div className="flex gap-4">
-                    <span className="text-3xl" aria-hidden="true">
-                      📍
-                    </span>
-                    <div>
-                      <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
-                      <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
-                      <p className="text-gray-700">Indore, MP, India</p>
-                    </div>
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Locations</h3>
+
+            <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-6 rounded-xl flex-1">
+              <div className="flex flex-col gap-6">
+                <div className="flex gap-4">
+                  <span className="text-3xl" aria-hidden="true">
+                    📍
+                  </span>
+                  <div>
+                    <p className="font-bold text-gray-900">Neural Nurture Pvt. Ltd.</p>
+                    <p className="text-gray-700">311 Shekhar Central 4-5, Manorama Ganj</p>
+                    <p className="text-gray-700">Indore, MP, India</p>
                   </div>
+                </div>
 
-                  <div className="h-px bg-blue-200/60" />
+                <div className="h-px bg-blue-200/60" />
 
-                  <div className="flex gap-4">
-                    <span className="text-3xl" aria-hidden="true">
-                      📍
-                    </span>
-                    <div>
-                      <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
-                      <p className="text-gray-700">San Francisco Bay Area</p>
-                      <p className="text-gray-700">California, US</p>
-                      <p className="text-gray-700">Phone: ‪+1 (628) 400-6896</p>
-                    </div>
+                <div className="flex gap-4">
+                  <span className="text-3xl" aria-hidden="true">
+                    📍
+                  </span>
+                  <div>
+                    <p className="font-bold text-gray-900">Neural Nurture Inc.</p>
+                    <p className="text-gray-700">San Francisco Bay Area</p>
+                    <p className="text-gray-700">California, US</p>
+                    <p className="text-gray-700">Phone: ‪+1 (628) 400-6896</p>
                   </div>
                 </div>
               </div>
@@ -90,17 +88,17 @@ export default function Contact() {
           </div>
 
           {/* Right Column - Contact Form */}
-          <div>
-            <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-8 rounded-xl">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
-              
+          <div className="flex flex-col">
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
+
+            <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 p-8 rounded-xl flex-1 flex flex-col">
               {submitted && (
                 <div className="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-lg mb-6">
                   Thank you for your message! We&apos;ll get back to you shortly.
                 </div>
               )}
               
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form onSubmit={handleSubmit} className="space-y-6 flex-1 flex flex-col">
                 <div>
                   <label htmlFor="name" className="block text-sm font-semibold text-gray-700 mb-2">
                     Name
@@ -127,16 +125,16 @@ export default function Contact() {
                   />
                 </div>
                 
-                <div>
+                <div className="flex-1 flex flex-col">
                   <label htmlFor="message" className="block text-sm font-semibold text-gray-700 mb-2">
                     Message
                   </label>
-                  <textarea 
+                  <textarea
                     id="message"
                     name="message"
                     rows={4}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white resize-none"
+                    className="w-full flex-1 min-h-[120px] px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white resize-none"
                   />
                 </div>
                 

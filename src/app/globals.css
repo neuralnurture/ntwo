@@ -83,9 +83,22 @@ body.dark-mode #home .text-gray-700 {
   color: #cbd5e1 !important;
 }
 
+/* Nav CTA - keep white text over its gradient in dark mode */
+body.dark-mode nav a.nav-cta {
+  color: #ffffff !important;
+}
+
 /* Sections */
 body.dark-mode section {
   background: #0f172a !important;
+}
+
+/* Products Section */
+body.dark-mode #products {
+  background: linear-gradient(180deg,
+    #0f172a 0%,
+    #1e1b4b 50%,
+    #1e293b 100%) !important;
 }
 
 body.dark-mode section.bg-gray-50 {

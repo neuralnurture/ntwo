@@ -201,6 +201,28 @@ Metadata is configured in `src/app/layout.tsx`. Update:
 - Title
 - Description
 - Keywords
+- OpenGraph / Twitter card tags
+
+### Social share image
+
+`layout.tsx` references `/og-image.png` for OpenGraph and Twitter cards. The image lives at `public/og-image.png` (1200x630) and is used for LinkedIn, X, Slack and WhatsApp previews.
+
+To regenerate it after a copy or branding change, edit and run the generator:
+
+```bash
+python3 -m venv .venv && ./.venv/bin/pip install Pillow
+./.venv/bin/python scripts/make-og-image.py
+```
+
+The script composes the card from `assets/images/nn-logo-gold.png` (brand mark) and `assets/images/nn-logo.png` (the high-resolution line art used as the background watermark). It reads fonts from `/System/Library/Fonts/Supplemental`, so it currently assumes macOS.
+
+**Note:** the card headline reads "Tiaris is live." Swap it for something evergreen once the launch moment has passed.
+
+## 📣 Tiaris links
+
+All outbound links to Tiaris go through `src/components/TiarisLink.tsx`, which appends UTM parameters and fires a `tiaris_click` Google Analytics event tagged with the `placement` prop. Current placements: `nav`, `nav-mobile`, `hero`, `products`, `footer`.
+
+To change the destination URL or campaign tags, edit that one file.
 
 ## 🐛 Troubleshooting
 

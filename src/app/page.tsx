@@ -1,6 +1,7 @@
 import Navigation from '@/components/Navigation'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
+import Products from '@/components/Products'
 import Team from '@/components/Team'
 import Services from '@/components/Services'
 import Waitlist from '@/components/Waitlist'
@@ -14,6 +15,7 @@ export default function Home() {
       <Navigation />
       <Hero />
       <About />
+      <Products />
       <Team />
       <Services />
       <Waitlist />

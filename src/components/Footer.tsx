@@ -1,26 +1,41 @@
 import Image from 'next/image'
 import logo from '../../assets/images/nn-logo.png'
+import TiarisLink from './TiarisLink'
 
 export default function Footer() {
   const socialLinks = [
     { name: 'GitHub', url: 'https://github.com/neuralnurture' },
     { name: 'Twitter', url: 'https://x.com/NeuralNurture' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/company/neuralnurture' },
-    { name: 'YouTube', url: 'https://www.youtube.com/@NeuralNurture' }
+    { name: 'YouTube', url: 'https://www.youtube.com/@NeuralNurture' },
+    { name: 'Instagram', url: 'https://www.instagram.com/tiaris.ai/' }
   ]
 
   return (
     <footer className="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-          {/* Social Links Section - Now on Left */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          {/* Products Section */}
+          <div>
+            <h4 className="text-lg font-bold mb-6">Products</h4>
+            <div className="flex flex-col gap-3">
+              <TiarisLink
+                placement="footer"
+                className="text-gray-400 hover:text-blue-400 transition-colors"
+              >
+                Tiaris &mdash; AI flight search
+              </TiarisLink>
+            </div>
+          </div>
+
+          {/* Social Links Section */}
           <div>
             <h4 className="text-lg font-bold mb-6">Follow Us</h4>
             <div className="flex gap-6 flex-wrap">
               {socialLinks.map((link) => (
-                <a 
+                <a
                   key={link.name}
-                  href={link.url} 
+                  href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-400 hover:text-blue-400 transition-colors"
@@ -41,7 +56,7 @@ export default function Footer() {
                 height={60}
                 className="logo-mark-footer"
               />
-              <div className="text-xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+              <div className="text-xl font-bold text-white">
                 Neural Nurture
               </div>
             </div>
@@ -52,7 +67,7 @@ export default function Footer() {
         </div>
         
         <div className="pt-8 border-t border-gray-700 text-center text-gray-400">
-          © 2025 Neural Nurture. All rights reserved.
+          © 2026 Neural Nurture. All rights reserved.
         </div>
       </div>
     </footer>

@@ -12,8 +12,8 @@ export default function About() {
     },
     {
       icon: '🚀',
-      title: 'Innovation Focused',
-      description: "We're developing next-generation AI tools for travel and privacy, and are open to early partnership opportunities."
+      title: 'Shipping Real Products',
+      description: "Tiaris, our AI flight search product, is live in the US and India. Privacy tooling is next, and we're open to early partnership opportunities."
     }
   ]
 
@@ -25,7 +25,7 @@ export default function About() {
         
         <div className="max-w-4xl mx-auto">
           <p className="text-lg text-gray-600 text-center mb-12 leading-relaxed">
-          Neural Nurture is in stealth mode, building AI solutions that bridge academic research and industry needs. Founded in 2025 by Tokyo Institute of Technology alumni with extensive experience at Amazon, Rakuten, and Woven by Toyota, we combine academic rigor with practical industry insight. Our founders bring world-class education from premier institutes, over 15 years of combined experience and 10+ publications in prestigious international conferences including CVPR, WACV, ISNN, and ICSC, we are uniquely positioned to tackle complex AI challenges.
+          Neural Nurture builds AI solutions that bridge academic research and industry needs. Our first product, Tiaris, is now live in the United States and India. Founded in 2025 by Tokyo Institute of Technology alumni with extensive experience at Amazon, Rakuten, and Woven by Toyota, we combine academic rigor with practical industry insight. Our founders bring world-class education from premier institutes, over 15 years of combined experience and 10+ publications in prestigious international conferences including CVPR, WACV, ISNN, and ICSC, we are uniquely positioned to tackle complex AI challenges.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6 mt-12">

@@ -2,10 +2,37 @@ import type { Metadata } from 'next'
 import './globals.css'
 import Script from 'next/script'
 
+const title = 'Neural Nurture - AI Research & Innovation'
+const description = 'An AI research lab building next-generation solutions in Machine Learning, NLP, and Computer Vision. Makers of Tiaris, AI-powered flight search, now live in the United States and India.'
+
 export const metadata: Metadata = {
-  title: 'Neural Nurture - AI Research & Innovation',
-  description: 'An emerging AI research lab developing next-generation solutions in Machine Learning, NLP, and Computer Vision - building the foundation for intelligent systems in travel and privacy.',
-  keywords: 'AI, Machine Learning, NLP, Computer Vision, Research, Neural Nurture',
+  metadataBase: new URL('https://ntwo.ai'),
+  title,
+  description,
+  keywords: 'AI, Machine Learning, NLP, Computer Vision, Research, Neural Nurture, Tiaris, AI flight search',
+  openGraph: {
+    title,
+    description,
+    url: 'https://ntwo.ai',
+    siteName: 'Neural Nurture',
+    type: 'website',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Neural Nurture - makers of Tiaris, AI-powered flight search',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    site: '@NeuralNurture',
+    images: ['/og-image.png'],
+  },
 }
 
 export default function RootLayout({

@@ -1,7 +1,9 @@
+import TiarisLink from './TiarisLink'
+
 export default function Hero() {
   return (
-    <section 
-      id="home" 
+    <section
+      id="home"
       className="relative overflow-hidden pt-32 pb-20 px-4 sm:px-6 lg:px-8 text-center"
       style={{
         background: 'linear-gradient(180deg, #dbeafe 0%, #e0e7ff 15%, #f3e8ff 30%, #fce7f3 45%, #fef3f2 60%, #ffffff 85%, #ffffff 100%)'
@@ -12,9 +14,13 @@ export default function Hero() {
       }} />
       
       <div className="relative z-10 max-w-4xl mx-auto">
-        <div className="inline-flex items-center gap-2 px-5 py-2 bg-gradient-to-r from-blue-100/50 to-purple-100/50 border border-blue-200 rounded-full text-sm font-semibold text-blue-600 mb-8 animate-fadeInUp">
-          ✨ Pioneering AI Research & Education
-        </div>
+        <a
+          href="#products"
+          className="inline-flex items-center gap-2 px-5 py-2 bg-gradient-to-r from-blue-100/50 to-purple-100/50 border border-blue-200 rounded-full text-sm font-semibold text-blue-600 mb-8 animate-fadeInUp hover:border-blue-400 transition-colors"
+        >
+          🚀 Tiaris is live &mdash; our first product
+          <span aria-hidden="true">&rarr;</span>
+        </a>
         
         <h1 className="text-4xl md:text-5xl font-black text-gray-900 mb-6 tracking-tight">
           Where AI Research Meets Real-World Impact
@@ -42,12 +48,12 @@ export default function Hero() {
           >
             Engage with us
           </a>
-          <a 
-            href="#waitlist" 
+          <TiarisLink
+            placement="hero"
             className="px-8 py-3 bg-white text-blue-600 border-2 border-blue-600 rounded-lg font-semibold hover:bg-blue-50 hover:-translate-y-0.5 transition-all"
           >
-            Join Waitlist
-          </a>
+            Try Tiaris
+          </TiarisLink>
         </div>
       </div>
     </section>

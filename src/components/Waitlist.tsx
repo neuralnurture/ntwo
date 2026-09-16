@@ -15,7 +15,7 @@ export default function Waitlist() {
     try {
       const formData = new FormData()
       formData.append('email', email)
-      formData.append('source', 'waitlist')
+      formData.append('source', 'privacy-waitlist')
 
       const response = await fetch(formspreeWaitlistEndpoint, {
         method: 'POST',
@@ -40,24 +40,24 @@ export default function Waitlist() {
   return (
     <section id="waitlist" className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl font-black text-gray-900 text-center mb-4">Join Our Waitlist</h2>
-        <p className="text-xl text-gray-600 text-center mb-12">Be the first to experience our AI solutions</p>
-        
+        <h2 className="text-4xl font-black text-gray-900 text-center mb-4">What We&apos;re Building Next</h2>
+        <p className="text-xl text-gray-600 text-center mb-12">Travel is live. Privacy is in the works.</p>
+
         <div className="max-w-3xl mx-auto">
           <div className="bg-gradient-to-br from-blue-100 to-purple-100 border border-blue-200 rounded-2xl p-10 text-center">
             <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full flex items-center justify-center text-5xl text-white mx-auto mb-6 shadow-lg">
-              🚀
+              🔐
             </div>
-            
-            <h3 className="text-3xl font-black text-gray-900 mb-4">Reimagining Travel & Privacy with AI</h3>
-            
+
+            <h3 className="text-3xl font-black text-gray-900 mb-4">Rethinking Privacy with AI</h3>
+
             <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-              We&apos;re building next-generation AI solutions to completely reimagine the way we make flight reservations and protect the privacy of users. Join our waitlist to get early access, exclusive updates, and special partnership opportunities.
+              With Tiaris shipped, our research team is now focused on AI that protects user privacy by default. Join the waitlist for early access, exclusive updates, and partnership opportunities.
             </p>
-            
+
             {submitted ? (
               <div className="bg-green-100 border border-green-400 text-green-700 px-6 py-4 rounded-lg mb-6">
-                Thank you for joining our waitlist! We&apos;ll be in touch soon with exclusive updates about our travel and privacy AI solutions.
+                Thank you for joining our waitlist! We&apos;ll be in touch soon with exclusive updates. In the meantime, Tiaris is live at tiaris.ai.
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto mb-8">
@@ -91,8 +91,8 @@ export default function Waitlist() {
                 <div className="text-sm text-gray-600">On Waitlist</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600">Q4 2025</div>
-                <div className="text-sm text-gray-600">Expected Launch</div>
+                <div className="text-3xl font-bold text-blue-600">1</div>
+                <div className="text-sm text-gray-600">Product Shipped</div>
               </div>
             </div>
           </div>
