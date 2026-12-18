@@ -164,7 +164,7 @@ neural-nurture-nextjs/
 │       ├── About.tsx           # About section
 │       ├── Team.tsx            # Team section
 │       ├── Services.tsx        # Services section
-│       ├── Waitlist.tsx        # Waitlist section
+│       ├── NextProduct.tsx     # Stealth product + waitlist
 │       ├── Careers.tsx         # Careers section
 │       ├── Contact.tsx         # Contact form (Formspree)
 │       └── Footer.tsx          # Footer

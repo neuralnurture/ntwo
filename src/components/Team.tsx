@@ -23,7 +23,7 @@ export default function Team() {
       name: 'Dr. Dinesh Daultani',
       title: 'Co-Founder | Computer Vision Expert',
       photo: dineshPhoto,
-      bio: "Dinesh completed his PhD from the Tokyo Institute of Technology, Japan in 2024. His PhD focused on narrowing the performance gap across diverse computer vision tasks, bridging the disparity between real-world and pristine/clean images. Previously, he worked at Woven by Toyota as a Data Scientist in the autonomous driving team from 2021 to 2022. He worked at Rakuten as a Research Scientist from 2018 to 2021, utilizing deep learning, machine learning, and reinforcement learning to solve computer vision, finance, cybersecurity, and e-commerce research problems. He received his Master of Science in Information Systems from Illinois State University in 2015 and his Bachelor of Engineering in Computer Science from CDGI, Indore in 2010."
+      bio: "Dinesh completed his PhD from the Tokyo Institute of Technology, Japan in 2024. His PhD focused on narrowing the performance gap across diverse computer vision tasks, bridging the disparity between real-world and pristine/clean images. Previously, he worked at Woven by Toyota as a Data Scientist in the autonomous driving team from 2021 to 2022. He worked at Rakuten as a Research Scientist from 2018 to 2021, utilizing deep learning, machine learning, and reinforcement learning to solve computer vision, finance, cybersecurity, and e-commerce research problems. He received his Master of Science in Information Systems from Illinois State University in 2017 and his Bachelor of Engineering in Computer Science from CDGI, Indore in 2014."
     }
   ]
 

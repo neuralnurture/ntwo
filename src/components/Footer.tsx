@@ -25,6 +25,12 @@ export default function Footer() {
               >
                 Tiaris &mdash; AI flight search
               </TiarisLink>
+              <a
+                href="#stealth"
+                className="text-gray-400 hover:text-blue-400 transition-colors"
+              >
+                Agentic threat defense &mdash; in stealth
+              </a>
             </div>
           </div>
 
